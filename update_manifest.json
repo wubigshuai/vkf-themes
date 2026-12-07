@@ -1,8 +1,17 @@
 {
-  "schema": 1,
-  "version": "v3.0f",
-  "version_code": 30001,
-  "download_url": "https://github.com/wubigshuai/vkf-themes/releases",
-  "notes": "v3.0f：云端主题包可按需下载；支持覆盖升级与软件内更新检测。",
-  "published": "2026-11-30"
+  "schema": 2,
+  "version": "v3.6f",
+  "version_code": 30601,
+  "channel": "slim",
+  "min_version_code": 30501,
+  "download_url": "https://github.com/wubigshuai/vkf-themes/releases/download/app-v3.6f/app-v3.6f.exe",
+  "package": {
+    "name": "L4D2 VKF v3.6f 安装版",
+    "channel": "slim",
+    "url": "https://github.com/wubigshuai/vkf-themes/releases/download/app-v3.6f/app-v3.6f.exe",
+    "sha256": "495268877df605a19b0739988c724f41bb5d36c5482d996a8d3b1b38f5072a81",
+    "size": 250448388
+  },
+  "notes": "v3.6f：续连窗口可手动接管（自带阶梯失效）；单套音量合并为一条滑块、上限 100%；六杀循环（默认关，含护耳适配）；单套音量倍率与连杀条默认关。",
+  "published": "2026-12-07"
 }
