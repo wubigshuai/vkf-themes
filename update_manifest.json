@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "version": "v3.6f",
-  "version_code": 30601,
+  "version": "v3.7f",
+  "version_code": 30701,
   "channel": "slim",
-  "min_version_code": 30501,
-  "download_url": "https://github.com/wubigshuai/vkf-themes/releases/download/app-v3.6f/app-v3.6f.exe",
+  "min_version_code": 30601,
+  "download_url": "https://github.com/wubigshuai/vkf-themes/releases/download/app-v3.7f/app-v3.7f.exe",
   "package": {
-    "name": "L4D2 VKF v3.6f 安装版",
+    "name": "L4D2 VKF v3.7f 安装版",
     "channel": "slim",
-    "url": "https://github.com/wubigshuai/vkf-themes/releases/download/app-v3.6f/app-v3.6f.exe",
-    "sha256": "495268877df605a19b0739988c724f41bb5d36c5482d996a8d3b1b38f5072a81",
-    "size": 250448388
+    "url": "https://github.com/wubigshuai/vkf-themes/releases/download/app-v3.7f/app-v3.7f.exe",
+    "sha256": "cd4ce97072a4b9de85d3c2f252bd1e79fa7f375501dbbd43b43222ef0c30229d",
+    "size": 250450529
   },
-  "notes": "v3.6f：续连窗口可手动接管（自带阶梯失效）；单套音量合并为一条滑块、上限 100%；六杀循环（默认关，含护耳适配）；单套音量倍率与连杀条默认关。",
-  "published": "2026-12-07"
+  "notes": "v3.7f：① 击杀检测改为枚举全部游戏进程逐个尝试，彻底修复「用一次兼容启动后没图标没音效、重启游戏没用只能重启电脑」；② SG552 拆成独立武器（识别/规则/音效齐全）；③ 概览页新增「存储位置」卡，C 盘空间不足可一键把素材和缓存搬到 D/E 盘。",
+  "published": "2026-12-12"
 }
