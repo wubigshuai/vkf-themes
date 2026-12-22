@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "version": "v3.9",
-  "version_code": 30900,
+  "version": "v3.8f",
+  "version_code": 30801,
   "channel": "slim",
   "min_version_code": 30701,
-  "download_url": "https://github.com/wubigshuai/vkf-themes/releases/download/app-v3.9/app-v3.9.exe",
+  "download_url": "https://github.com/wubigshuai/vkf-themes/releases/download/app-v3.8f/app-v3.8f.exe",
   "package": {
-    "name": "L4D2 VKF v3.9 安装版",
+    "name": "L4D2 VKF v3.8f 安装版",
     "channel": "slim",
-    "url": "https://github.com/wubigshuai/vkf-themes/releases/download/app-v3.9/app-v3.9.exe",
-    "sha256": "0626cbf8d0842ad26c243455c85aa5fa92d2c93ab57ef8a6a57354f51c1867a7",
-    "size": 355999846
+    "url": "https://github.com/wubigshuai/vkf-themes/releases/download/app-v3.8f/app-v3.8f.exe",
+    "sha256": "fabb0aaff1289517fe80338a058fcddd7cc025c6b3b597485911ea3384182567",
+    "size": 250547586
   },
-  "notes": "v3.9：79 套高清高帧素材（60fps KillBanner 重渲染，连杀段徽记统一首杀大小）+ 素材版本共存可切换（fx-v1 经典 / fx-v2 高清，新装默认高清、老用户不强制、本地只留一份）。",
-  "published": "2026-12-22"
+  "notes": "v3.8f：① 新增可选「帧内绘制」显示后端，A 卡/Vulkan/DXVK 全屏下图标也能显示；② 显示逻辑对齐：预览以面板为准、首击延迟消除、图标位置大小归一、新素材尺寸修复；③ 游戏内随机换反馈与单把武器手动改统一路线，随机结果立即显示、手改可靠覆盖。",
+  "published": "2026-12-21"
 }
