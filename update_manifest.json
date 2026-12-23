@@ -9,8 +9,8 @@
     "name": "L4D2 VKF v4.0 安装版",
     "channel": "slim",
     "url": "https://github.com/wubigshuai/vkf-themes/releases/download/app-v4.0/app-v4.0.exe",
-    "sha256": "45d71e4edca0d785b6d933a9277368f967be3cb6f9050834a0f807deb30f6cdf",
-    "size": 256592225
+    "sha256": "a14565553885253030936958757832c377fca06566d3da0c358e07140e6ce99f",
+    "size": 256596223
   },
   "notes": "v4.0 重打包：① 修复经典 v1 素材被套用 v2 高清框表导致 2~4 杀缩到四成、粒子被硬裁；② 下载优先多次尝试 GitHub 直链并断点续传，减少慢镜像；③ 帧内绘制真正接线，自动/帧内/桌面三模式 strict 分离；④ 1~6 杀外环尺寸统一；⑤ 炫彩按官方 KillBanner V1/V2/V3 色卡定向修正；⑥ ALT+F / ALT+1~5 切套零延迟，帧内预载风暴根治。",
   "published": "2026-12-23"
