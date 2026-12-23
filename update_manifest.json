@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "version": "v3.8f",
-  "version_code": 30801,
+  "version": "v4.0",
+  "version_code": 40000,
   "channel": "slim",
-  "min_version_code": 30701,
-  "download_url": "https://github.com/wubigshuai/vkf-themes/releases/download/app-v3.8f/app-v3.8f.exe",
+  "min_version_code": 30801,
+  "download_url": "https://github.com/wubigshuai/vkf-themes/releases/download/app-v4.0/app-v4.0.exe",
   "package": {
-    "name": "L4D2 VKF v3.8f 安装版",
+    "name": "L4D2 VKF v4.0 安装版",
     "channel": "slim",
-    "url": "https://github.com/wubigshuai/vkf-themes/releases/download/app-v3.8f/app-v3.8f.exe",
-    "sha256": "fabb0aaff1289517fe80338a058fcddd7cc025c6b3b597485911ea3384182567",
-    "size": 250547586
+    "url": "https://github.com/wubigshuai/vkf-themes/releases/download/app-v4.0/app-v4.0.exe",
+    "sha256": "dcbefe0ed5f284d102e039e8929ee9e9b1029d6364ce0f22bfffb66eb9ab7eab",
+    "size": 256598106
   },
-  "notes": "v3.8f：① 新增可选「帧内绘制」显示后端，A 卡/Vulkan/DXVK 全屏下图标也能显示；② 显示逻辑对齐：预览以面板为准、首击延迟消除、图标位置大小归一、新素材尺寸修复；③ 游戏内随机换反馈与单把武器手动改统一路线，随机结果立即显示、手改可靠覆盖。",
-  "published": "2026-12-21"
+  "notes": "v4.0：① 帧内绘制真正接线，自动/帧内/桌面三模式 strict 分离；② 1~6 杀外环尺寸统一且清晰度与加载速度提升；③ 炫彩按官方 KillBanner V1/V2/V3 色卡定向修正；④ ALT+F / ALT+1~5 切套零延迟，帧内预载风暴根治。",
+  "published": "2026-12-23"
 }
