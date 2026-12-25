@@ -39,8 +39,8 @@
   "manual_patch_exe": {
     "name": "L4D2 VKF v4.0.1 一键更新补丁（EXE，双击即用）",
     "url": "https://github.com/wubigshuai/vkf-themes/releases/download/app-v4.0.1/app-v4.0.1-patch.exe",
-    "sha256": "ac508ef2e2637c61ce83d81b59bec582342fb2e5924d76bbad179e7b97df7bf2",
-    "size": 2595022,
-    "description": "双击自动定位程序目录，无需解压/选路径；仅用于 v4.0 升级到 v4.0.1，自动备份原文件。"
+    "sha256": "28bec4ade0de03235d6cdb14708b905397d4e71c7e73c43cb5ee473d84b1b200",
+    "size": 2596091,
+    "description": "按程序真实版本索引自动定位 v4.0 目录，无需解压/选路径；跳过已装好的 4.0.1，自动备份原文件。"
   }
 }
