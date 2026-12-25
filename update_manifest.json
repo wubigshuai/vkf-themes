@@ -20,9 +20,10 @@
       "to": "v4.0.1",
       "to_code": 40010,
       "url": "https://github.com/wubigshuai/vkf-themes/releases/download/app-v4.0.1/app-v4.0.1-delta.zip",
-      "sha256": "58005f5b9e4e5450dd4890e9dc02e16533246fffea021be8f8ccfe8226a48adc",
-      "size": 197518,
+      "sha256": "d3f5fed685d36cf0f86c480d845e38984d726a41381757802628c34c01ec1912",
+      "size": 238280,
       "files": [
+        "_internal/bin/kf_engine.dll",
         "_internal/runtime/site/_vkf_main.pyc",
         "_internal/runtime/site/kf_cloud.pyc",
         "_internal/runtime/site/kf_common.pyc",
@@ -31,7 +32,7 @@
         "_internal/runtime/site/ui_shell.pyc",
         "ui_assets_manager.py"
       ],
-      "notes": "v4.0.1 增量修复：一键更新 Config 映射修复 + 分片下载 + 自动增量更新主链路（193KB，自动备份/失败回滚）。"
+      "notes": "v4.0.1 修复：① 修复一键更新 Config 不可 dict 转换导致下载不启动；② 主体安装包与素材下载共用 10 片/8 路动态派发并发引擎；③ 新增自动增量更新主链路（几十 KB 补丁替代 245MB 整包，自动备份+失败回滚），整包仍作兜底；④ 保留默认桌面叠加与 DXVK 跨版本定位。素材与音效未改动。"
     }
   ],
   "notes": "v4.0.1：① 默认桌面叠加（含老配置升级自动迁移），帧内绘制可在设置里手动开启；② DXVK 跨版本通用定位，帧内绘制不再受 DXVK 版本变动影响；③ 修复已下载素材「删除」按钮消失，新增「素材管理」入口；④ 下载提速：4 并发聚合测速 + 10 片/8 路动态派发 + 实时吞吐评分，不删任何线路，支持自定义 download_proxies；⑤ 修复一键更新 Config 不可 dict 转换，新增自动增量更新主链路（4.0 可几十 KB 增量升级，整包仍作兜底）；⑥ 版本号 v4.0.1。素材与音效未改动。",
@@ -39,8 +40,8 @@
   "manual_patch_exe": {
     "name": "L4D2 VKF v4.0.1 一键更新补丁（EXE，双击即用）",
     "url": "https://github.com/wubigshuai/vkf-themes/releases/download/app-v4.0.1/app-v4.0.1-patch.exe",
-    "sha256": "28bec4ade0de03235d6cdb14708b905397d4e71c7e73c43cb5ee473d84b1b200",
-    "size": 2596091,
-    "description": "按程序真实版本索引自动定位 v4.0 目录，无需解压/选路径；跳过已装好的 4.0.1，自动备份原文件。"
+    "sha256": "0e0573b2d3e47cf723a5aad999b793bdc80b015255167074d6bcb492b25ad0a5",
+    "size": 2629195,
+    "description": "按程序真实版本索引自动定位 v4.0 目录，无需解压/选路径；包含通用 DXVK 定位引擎，跳过已装好的 4.0.1，自动备份原文件。"
   }
 }
